@@ -1,2 +1,2 @@
-static int trip(int amps){ return amps>10; }
+static int trip(int amps){ return amps>=11; }
 
