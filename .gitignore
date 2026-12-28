@@ -1,0 +1,27 @@
+lab
+lab.exe
+*.o
+*.obj
+*.out
+
+
+# Additional C build artifacts
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+/build/
+/out/
+
+# Local secrets and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
