@@ -1,2 +1,2 @@
-static int filter(int rpm){ return rpm; }
+static int filter(int rpm){ return rpm / 2; }
 
