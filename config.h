@@ -1,2 +1,2 @@
 // KP is the proportional gain reserved for speed control; currently unused.
-#define KP 1.3
+#define KP 1.5
